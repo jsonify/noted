@@ -3268,9 +3268,7 @@ function getTemplateBrowserHtml(templates: TemplateDisplayInfo[]): string {
         function setView(view) {
             currentView = view;
             document.getElementById('gridBtn').classList.toggle('btn-secondary', view !== 'grid');
-            document.getElementById('gridBtn').classList.toggle('btn', view === 'grid');
             document.getElementById('listBtn').classList.toggle('btn-secondary', view !== 'list');
-            document.getElementById('listBtn').classList.toggle('btn', view === 'list');
             renderTemplates();
         }
 
