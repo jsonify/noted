@@ -1,0 +1,7 @@
+overrides:
+  '@conventional-changelog/git-client': '^3.2.0'
+
+allowBuilds:
+  '@vscode/vsce-sign': true
+  esbuild: true
+  keytar: true

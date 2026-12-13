@@ -1482,37 +1482,38 @@
     "publish:release": "git push --follow-tags origin main",
     "generate:graph-data": "npx ts-node scripts/generateGraphTestData.ts"
   },
-  "packageManager": "pnpm@8.15.9",
-  "pnpm": {
-    "overrides": {
-      "@conventional-changelog/git-client": ">=2.0.0"
-    }
-  },
+  "packageManager": "pnpm@12.29.0",
   "devDependencies": {
-    "@types/chai": "^4.3.20",
+    "@types/chai": "^5.2.3",
     "@types/js-yaml": "^4.0.9",
-    "@types/markdown-it": "^14.1.2",
-    "@types/marked": "^6.0.0",
+    "@types/markdown-it": "^14.2.0",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^18.19.130",
-    "@types/sinon": "^17.0.4",
-    "@types/vscode": "^1.107.0",
-    "@vscode/test-electron": "^2.5.2",
-    "@vscode/vsce": "^3.7.1",
-    "chai": "^4.5.0",
+    "@types/node": "^26.6.12",
+    "@types/sinon": "^22.0.2",
+    "@types/vscode": "1.107.0",
+    "@vscode/test-electron": "^3.1.0",
+    "@vscode/vsce": "^4.1.1",
+    "chai": "^6.3.0",
     "conventional-changelog-cli": "^5.0.0",
-    "esbuild": "^0.27.1",
-    "glob": "^11.1.0",
-    "mocha": "^11.7.5",
-    "sinon": "^21.0.0",
+    "esbuild": "^0.28.2",
+    "glob": "11.1.0",
+    "mocha": "^12.0.3",
+    "sinon": "^22.1.0",
     "standard-version": "^9.5.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "dependencies": {
-    "chrono-node": "^2.9.0",
-    "fuse.js": "^7.1.0",
-    "js-yaml": "^4.1.1",
+    "chrono-node": "^2.10.3",
+    "fuse.js": "^7.5.0",
+    "js-yaml": "^5.6.0",
     "markdown-it-regex": "^0.2.2",
-    "marked": "^16.4.2"
+    "marked": "^18.4.1"
+  },
+  "overrides": {
+    "@conventional-changelog/git-client": "^3.2.0"
+  },
+  "allowScripts": {
+    "@vscode/vsce-sign@2.1.1": true,
+    "esbuild@0.28.2": true
   }
 }
