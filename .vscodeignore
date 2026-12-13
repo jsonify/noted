@@ -22,6 +22,7 @@ scripts/**
 
 # Exclude documentation (users can view on GitHub)
 docs/**
+!docs/walkthrough/**
 CLAUDE.md
 notes.md
 plan.md
